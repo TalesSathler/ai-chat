@@ -1,0 +1,10 @@
+services:
+  app:
+    container_name: ai-assistant-chat_frontend
+    build: ./docker/node
+    volumes:
+      - './:/var/www'
+    ports:
+      - "3000:8000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

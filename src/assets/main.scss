@@ -1,0 +1,44 @@
+:root {
+    --color-primary: #003a8c;
+    --color-gray: #f0f0f0;
+}
+
+@keyframes pulse-primary {
+  0% {
+    box-shadow: 0 0 0 0 var(--color-primary);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px var(--color-primary);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 var(--color-primary);
+  }
+}
+
+@keyframes pulse-gray {
+  0% {
+    box-shadow: 0 0 0 0 var(--color-gray);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px var(--color-gray);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 var(--color-gray);
+  }
+}
+
+.recording-pulse-primary {
+  animation: pulse-primary 1s infinite;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.speaking-pulse {
+  animation: pulse-gray 1s infinite;
+}
